@@ -5,7 +5,7 @@
 import re
 
 EMAIL = "aromanan@umich.edu"
-CODE_URL = "\\url{https://github.com/Mack-26/learning-in-the-frame-of-the-wind}"
+CODE_URL = "\\url{https://github.com/Mack-26/comoving-frame-pinns}"
 
 src = open("main.tex").read()
 abstract = src[src.index("\\begin{abstract}"):src.index("\\end{abstract}") + len("\\end{abstract}")]
