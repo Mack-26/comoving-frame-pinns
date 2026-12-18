@@ -97,8 +97,8 @@ spread of pollutants~\citep{ctenet2025}, and we test on real tracer campaigns.
 
 We show that the cause is \emph{where} the field is represented, not the optimiser or the network size. In a fixed
 frame an advected plume is a sum of temporal oscillations whose frequencies grow with the wind; networks with $\tanh$
-activations fit only low temporal frequencies and extrapolate no oscillation, so they fail to fit the observed window
-at high P\'eclet and forecast poorly beyond it. Representing the field in a frame that moves with the learned velocity, a learned change of coordinates,
+activations fit only low temporal frequencies and extrapolate no oscillation, so at high P\'eclet they either fit the observed window
+poorly or, when they fit it, fail to extrapolate. Representing the field in a frame that moves with the learned velocity, a learned change of coordinates,
 removes the oscillations. Our contributions:
 \begin{enumerate}[leftmargin=*,itemsep=1pt,topsep=2pt]
   \item \textbf{Diagnosis} (Section~\ref{sec:mechanism}). Given the true wind and noise-free data everywhere in the window,
@@ -345,6 +345,10 @@ field by $c=4$ (Table~\ref{tab:plugin}). (iii) Forecasting fails even below that
 the window (error at least $\NSpecExtrapMin$\% at every frequency), whereas the co-moving factors are monotone decays.
 Explicit temporal Fourier features (32 frequencies) lift the first limit but not the second: a rank-16 fixed-frame model
 then reaches $\NDiagTffFc$\% forecast error with perfect data, still an order of magnitude worse than \colr{}.
+(iv) Neither the physics loss nor the input embedding causes the failure (Table~\ref{tab:controls}): without the
+residual ($\lambda=0$) fixed-frame models do not escape a trivial solution but get worse ($\NCtlDenseWinZero$--$\NCtlFFWinZero$\%
+window error), while the frame models still recover the field from 8 sensors ($\NCtlColrWinZero$--$\NCtlFrameMLPWinZero$\%);
+a dense PINN on raw, non-periodic $(x,t)$ fits the window ($\NCtlDenseRawWin$\%) but forecasts with $\NCtlDenseRawFc$\% error.
 
 \begin{figure}[t]
   \centering
@@ -772,6 +776,24 @@ Model & Wind & Params & NMSE & $R$ & FB & FMS & KSP & RANK \\
 \inputtable tab_etex_unbounded_rows.tex 
 \bottomrule
 \end{tabular}
+\end{table}
+
+\paragraph{Mechanism controls.} Table~\ref{tab:controls} gives the controls of Section~\ref{sec:mechanism}(iv).
+\begin{table}[h]
+  \centering
+  \caption{Mechanism controls at P\'eclet 400 ($c=4$), 8 sensors, 5 seeds: relative $L_2$ error (\%) of the full field
+  in the observed window and in the forecast, with the physics residual ($\lambda=1$) and data only ($\lambda=0$).}
+  \label{tab:controls}
+  \small
+  \begin{tabular}{@{}lcccc@{}}
+  \toprule
+  & \multicolumn{2}{c}{$\lambda=1$} & \multicolumn{2}{c}{$\lambda=0$} \\
+  \cmidrule(lr){2-3}\cmidrule(lr){4-5}
+  Model & window & forecast & window & forecast \\
+  \midrule
+  \inputtable tab_controls.tex
+  \bottomrule
+  \end{tabular}
 \end{table}
 
 \paragraph{2D results.} Table~\ref{tab:2d} gives the 2D results summarised in Section~\ref{sec:2d}.
