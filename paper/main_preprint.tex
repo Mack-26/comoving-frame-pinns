@@ -72,27 +72,34 @@ as a limitation of sparse-sensor forecasting.
   \label{fig:teaser}
 \end{figure*}
 
-Forecasting the spread of a pollutant is an inverse problem followed by an extrapolation. A few monitors record
-concentrations over a window of time; the wind and the effective diffusivity are uncertain; and the quantity of
-interest is the concentration field \emph{after} the window, where no data exist. Physics-informed neural
-networks~\citep{raissi2019pinn,karniadakis2021piml} are an attractive tool for this setting because they combine scarce
-data with a governing equation and identify unknown coefficients jointly with the field. They have been applied to
-air quality~\citep{ctenet2025}, groundwater~\citep{gwpinn}, glaciers~\citep{teisberg2021ice} and many other
-environmental systems.
+Many learning problems ask a network to represent a quantity that \emph{moves}: a deforming object in a video, a
+scene in a world model, a plume of smoke or a pressure wave, observed by a few sensors and to be predicted beyond the
+data. Coordinate networks (neural fields) are the standard tool for such signals~\citep{xie2022neuralfields}, and they
+are known to be biased towards low frequencies~\citep{rahaman2019spectral,basri2020frequency}; Fourier
+features~\citep{tancik2020fourier} lift this bias in space. Motion turns it into a problem in \emph{time}: a pattern
+moving past a fixed location produces a fast temporal oscillation there, which a network neither fits nor extrapolates.
+Dynamic neural fields sidestep this by learning a deformation into a canonical frame~\citep{pumarola2021dnerf,park2021nerfies},
+in the spirit of spatial transformers~\citep{jaderberg2015stn}, but they are fitted to dense images and not asked to
+forecast.
 
-PINNs are known to struggle with advection-dominated problems~\citep{krishnapriyan2021failure}. A large body of
-recent work removes this failure in the \emph{forward} setting with better optimisers, precision, architectures or
-features~\citep{rathore2024challenges,xu2025fp64,wu2026iterative,kaminsky2026overcoming,datar2026fast}. The failure
-persists in the setting that matters for pollution forecasting: an \emph{unknown} wind, a few noisy sensors and a
-forecast beyond the data. At P\'eclet 400 with eight sensors, dense, Fourier-feature, pruned, low-rank and causally
-trained PINNs, float64 with L-BFGS, Lagrangian~\citep{mojgani2023lagrangian} and time-induced~\citep{dai2026tinns}
-networks all forecast with at least $\NBaselineMinFour$\% error.
+We study this failure where the physics is known exactly, so that it can be measured: advection-dominated transport
+learned by physics-informed neural networks (PINNs)~\citep{raissi2019pinn,karniadakis2021piml}, which combine scarce
+data with a governing equation and identify unknown coefficients, such as the velocity, jointly with the field.
+The task is an inverse problem followed by an extrapolation: a few sensors observe a window of time, the velocity
+and diffusivity are unknown, and the quantity of interest is the field \emph{after} the window. PINNs are known to
+struggle with advection~\citep{krishnapriyan2021failure}, and recent work removes the failure in the \emph{forward}
+setting with better optimisers, precision, architectures or
+features~\citep{rathore2024challenges,xu2025fp64,wu2026iterative,kaminsky2026overcoming,datar2026fast}. It persists in
+the setting above: at P\'eclet 400 with eight sensors, dense, Fourier-feature, pruned, low-rank and causally trained
+PINNs, float64 with L-BFGS, Lagrangian~\citep{mojgani2023lagrangian} and time-induced~\citep{dai2026tinns} networks all
+forecast with at least $\NBaselineMinFour$\% error. The application that motivates the setting is forecasting the
+spread of pollutants~\citep{ctenet2025}, and we test on real tracer campaigns.
 
 We show that the cause is \emph{where} the field is represented, not the optimiser or the network size. In a fixed
 frame an advected plume is a sum of temporal oscillations whose frequencies grow with the wind; networks with $\tanh$
 activations fit only low temporal frequencies and extrapolate no oscillation, so they fail to fit the observed window
-at high P\'eclet and forecast poorly beyond it. Representing the field in the frame of the learned wind removes
-the oscillations. Our contributions:
+at high P\'eclet and forecast poorly beyond it. Representing the field in a frame that moves with the learned velocity, a learned change of coordinates,
+removes the oscillations. Our contributions:
 \begin{enumerate}[leftmargin=*,itemsep=1pt,topsep=2pt]
   \item \textbf{Diagnosis} (Section~\ref{sec:mechanism}). Given the true wind and noise-free data everywhere in the window,
   fixed-frame models of rank up to 64 still collapse to the mean field; their failure tracks the temporal frequency
