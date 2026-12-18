@@ -44,5 +44,5 @@ arxiv:
 	cd paper && cp main_preprint.bbl arxiv/main.bbl && cp numbers.tex icml2027.sty arxiv/ \
 	  && cp $$(grep -oE 'figures/[A-Za-z0-9_]+\.pdf' main_preprint.tex | sort -u) arxiv/figures/ \
 	  && python3 make_icml.py --arxiv arxiv/main.tex
-	cd paper/arxiv && tectonic -X compile main.tex && COPYFILE_DISABLE=1 tar czf ../arxiv.tar.gz main.tex main.bbl numbers.tex icml2027.sty figures
+	cd paper/arxiv && tectonic -X compile main.tex && COPYFILE_DISABLE=1 tar --no-xattrs -czf ../arxiv.tar.gz main.tex main.bbl numbers.tex icml2027.sty figures
 	@echo "wrote paper/arxiv.tar.gz (test build: paper/arxiv/main.pdf)"

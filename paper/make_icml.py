@@ -123,7 +123,8 @@ if "--arxiv" in sys.argv:
     s = open("main_preprint.tex").read()
     s = "\n".join(l for l in s.split("\n") if not l.startswith("\\ifXeTeX"))           # local XeTeX font line
     s = re.sub(r"\\inputtable (tab_[A-Za-z0-9_]+\.tex)", lambda m: open(m.group(1)).read().strip(), s)
+    s = re.sub(r"\\input\{(tab_[A-Za-z0-9_]+\.tex)\}", lambda m: open(m.group(1)).read().strip(), s)
     s = s.replace("\\bibliography{references}", "\\input{main.bbl}")
-    assert "\\inputtable tab_" not in s and "fontspec" not in s
+    assert not re.search(r"\\input(table)?[ {]tab_", s) and "fontspec" not in s
     open(out, "w").write(s)
     print("wrote", out)
