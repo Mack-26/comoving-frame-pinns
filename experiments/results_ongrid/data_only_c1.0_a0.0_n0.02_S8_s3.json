@@ -1,0 +1,23 @@
+{
+ "model": "data_only",
+ "fs": 0,
+ "tag": "",
+ "seed": 3,
+ "noise": 0.02,
+ "c_true": 1.0,
+ "amp": 0.0,
+ "kappa_true": 0.01,
+ "n_sensors": 8,
+ "err_interp": 0.4889930870393001,
+ "err_extrap": 0.7050772190826643,
+ "err_final": 1.062592175738165,
+ "mass_drift": 1.326239268557424,
+ "n_params": 12993,
+ "n_nonzero": 12993,
+ "train_time_s": 12.899553537368774,
+ "c_init": 0.5,
+ "kappa_amp_true": 0.0,
+ "mu_true": 0.0,
+ "basis": "mlp",
+ "oracle": 0
+}

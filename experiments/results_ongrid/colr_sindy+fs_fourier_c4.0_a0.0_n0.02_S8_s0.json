@@ -1,0 +1,32 @@
+{
+ "model": "colr_sindy",
+ "fs": 1,
+ "tag": "_fourier",
+ "seed": 0,
+ "noise": 0.02,
+ "c_true": 4.0,
+ "amp": 0.0,
+ "kappa_true": 0.01,
+ "n_sensors": 8,
+ "err_interp": 0.15525650317539932,
+ "err_extrap": 0.07820322718255257,
+ "err_final": 0.07896298721086747,
+ "mass_drift": 0.06531985311947136,
+ "n_params": 3,
+ "n_nonzero": 3,
+ "train_time_s": 510.0223433971405,
+ "c_init": 3.9999999999999982,
+ "c_hat": 4.000236511230469,
+ "kappa_hat": 0.0,
+ "wind_rmse": 0.00023651123046875,
+ "kappa_relerr": 1.0,
+ "sindy_terms": {
+  "u": 1.469687819480896,
+  "u_x": -4.000236511230469,
+  "u^2": -4.840634822845459
+ },
+ "kappa_amp_true": 0.0,
+ "mu_true": 0.0,
+ "basis": "fourier",
+ "oracle": 0
+}

@@ -1,0 +1,30 @@
+{
+ "model": "frame_mlp",
+ "fs": 1,
+ "seed": 1,
+ "cx_true": 4.66910624227362,
+ "cy_true": -1.2420821178620003,
+ "kappa_true": 0.0033,
+ "noise": 0.02,
+ "n_sensors": 16,
+ "err_interp": 0.09081171956062403,
+ "err_extrap": 0.133443335358799,
+ "err_final": 0.1810517221606519,
+ "n_params": 13249,
+ "train_time_s": 563.1665229797363,
+ "c_init": [
+  0.0,
+  0.0
+ ],
+ "tag": "_lam1.0",
+ "lam": 1.0,
+ "var_K": null,
+ "cx_hat": 4.703867723260692,
+ "cy_hat": -1.2331291565587066,
+ "wind_relerr": 0.007429568630448985,
+ "kappa_hat": 0.0029020493384450674,
+ "kappa_relerr": 0.12059110956210078,
+ "hour0": 0,
+ "wind_noise": 0.1,
+ "real_wind": 1
+}

@@ -1,0 +1,15 @@
+PINN & 12,993 & Adam 8k & fp32 & 9.5 \\
+PINN, causal training & 12,993 & Adam 8k & fp32 & 9.5 \\
+Fourier-feature PINN & 14,785 & Adam 8k & fp32 & 11.2 \\
+Small PINN & 673 & Adam 8k & fp32 & 6.4 \\
+Low-rank PINN & 2,241 & Adam 8k & fp32 & 9.3 \\
+Pruned PINN (90\%) & 1,531 & Adam 8k & fp32 & 12.2 \\
+Separable, fixed frame & 1,952 & Adam 8k & fp32 & 6.6 \\
+Separable, fixed frame + temporal Fourier & 11,200 & Adam 8k & fp32 & 7.0 \\
+4D-Var (spectral solver) & 33 & Adam 3k (adjoint by AD) & fp32 & 16.9 \\
+CoLR, no frame search & 1,952 & Adam 8k & fp32 & 1.4 \\
+Lagrangian PINN & 10,702 & Adam(AMSGrad) 8k & fp32 & 16.5 \\
+Lagrangian PINN, tuned lr & 10,702 & Adam(AMSGrad) 8k & fp32 & 16.6 \\
+TINN (Levenberg--Marquardt) & 1,222 & Levenberg--Marquardt 1.5k & fp32 & 64.5 \\
+Co-moving MLP (ours) & 12,993 & Adam 8k & fp32 & 9.2 \\
+\textbf{CoLR-PINN (ours)} & 1,952 & Adam 8k & fp32 & 6.8 \\

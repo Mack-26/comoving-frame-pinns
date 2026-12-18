@@ -1,0 +1,33 @@
+{
+ "model": "frame_mlp",
+ "fs": 1,
+ "tag": "",
+ "seed": 1,
+ "noise": 0.02,
+ "c_true": 2.0,
+ "amp": 1.5,
+ "kappa_true": 0.01,
+ "n_sensors": 8,
+ "err_interp": 0.01348395048262499,
+ "err_extrap": 0.020779008143042618,
+ "err_final": 0.03552890104016472,
+ "mass_drift": 0.00404506724499457,
+ "n_params": 12993,
+ "n_nonzero": 12993,
+ "train_time_s": 542.6019282341003,
+ "c_init": 3.1499999999999977,
+ "c_hat": 2.0128674507141113,
+ "kappa_hat": 0.010271835140883923,
+ "wind_rmse": 0.02068202506736043,
+ "kappa_relerr": 0.027183514088392237,
+ "wind_alpha": [
+  0.011395728215575218
+ ],
+ "wind_beta": [
+  1.480178952217102
+ ],
+ "kappa_amp_true": 0.0,
+ "mu_true": 0.0,
+ "basis": "mlp",
+ "oracle": 0
+}

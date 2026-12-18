@@ -1,0 +1,30 @@
+{
+ "model": "dense_ff",
+ "fs": 1,
+ "seed": 2,
+ "cx_true": 4.230545748959645,
+ "cy_true": -1.5287100010107957,
+ "kappa_true": 0.0033,
+ "noise": 0.02,
+ "n_sensors": 16,
+ "err_interp": 0.9053003185368784,
+ "err_extrap": 0.8563956500522533,
+ "err_final": 0.8324311894601691,
+ "n_params": 14785,
+ "train_time_s": 584.8731281757355,
+ "c_init": [
+  0.0,
+  0.0
+ ],
+ "tag": "_lam1.0",
+ "lam": 1.0,
+ "var_K": null,
+ "cx_hat": 4.198316459547146,
+ "cy_hat": -1.4902863212417565,
+ "wind_relerr": 0.011148905528758019,
+ "kappa_hat": 0.019131483510136604,
+ "kappa_relerr": 4.797419245495941,
+ "hour0": 168,
+ "wind_noise": 0.1,
+ "real_wind": 1
+}

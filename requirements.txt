@@ -1,0 +1,9 @@
+# Exact versions used for all reported results (CPU-only PyTorch; no GPU required).
+# Install: python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt
+#   (CPU wheels: add --index-url https://download.pytorch.org/whl/cpu --extra-index-url https://pypi.org/simple)
+torch==2.15.0
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+matplotlib==3.11.2
+h5py  # PDEBench data (experiments/pdebench_data.py)

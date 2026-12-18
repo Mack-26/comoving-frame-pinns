@@ -1,0 +1,25 @@
+{
+ "model": "data_only",
+ "fs": 0,
+ "seed": 1,
+ "cx_true": 4.230545748959645,
+ "cy_true": -1.5287100010107957,
+ "kappa_true": 0.0033,
+ "noise": 0.02,
+ "n_sensors": 16,
+ "err_interp": 2.32720143711353,
+ "err_extrap": 2.42402403594079,
+ "err_final": 1.808940041759637,
+ "n_params": 13249,
+ "train_time_s": 11.03252363204956,
+ "c_init": [
+  0.0,
+  0.0
+ ],
+ "tag": "",
+ "lam": 0.1,
+ "var_K": null,
+ "hour0": 168,
+ "wind_noise": 0.1,
+ "real_wind": 1
+}

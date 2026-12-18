@@ -1,0 +1,22 @@
+{
+ "model": "data_only",
+ "fs": 0,
+ "seed": 3,
+ "cx_true": 3.0,
+ "cy_true": 1.5,
+ "kappa_true": 0.005,
+ "noise": 0.02,
+ "n_sensors": 16,
+ "err_interp": 1.8984503605280263,
+ "err_extrap": 3.5237431326395527,
+ "err_final": 4.849498295005592,
+ "n_params": 13249,
+ "train_time_s": 10.660319805145264,
+ "c_init": [
+  0.5,
+  0.5
+ ],
+ "tag": "",
+ "lam": 0.1,
+ "var_K": null
+}

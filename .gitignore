@@ -1,0 +1,31 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# third-party papers (copyrighted) and the authors' private review draft
+*.pdf
+!paper/figures/*.pdf
+papers/
+# large field dumps (regenerable)
+experiments/figruns/*.npy
+experiments/**/field_*.npy
+# LaTeX build artifacts
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.synctex.gz
+# not for the public repository: internal notes and reviews, scratch tools, build outputs,
+# superseded results, and ETEX-1 raw files (JRC; download them yourself, see README)
+paper/RESEARCH_PLAN.md
+paper/REVIEW_internal*.md
+paper/lit_venues_2025_2026.md
+paper/datasets_survey.md
+paper/main_icml.tex
+paper/arxiv/
+paper/arxiv.tar.gz
+tools/
+experiments/results_stale/
+experiments/data/etex/

@@ -1,0 +1,32 @@
+{
+ "model": "dense_sindy",
+ "fs": 1,
+ "tag": "_causal",
+ "seed": 0,
+ "noise": 0.02,
+ "c_true": 2.0,
+ "amp": 0.0,
+ "kappa_true": 0.01,
+ "n_sensors": 8,
+ "err_interp": 0.062339107283173094,
+ "err_extrap": 0.08681004372854406,
+ "err_final": 0.13001738504311564,
+ "mass_drift": 0.016808102433065884,
+ "n_params": 2,
+ "n_nonzero": 2,
+ "train_time_s": 572.4051802158356,
+ "c_init": 2.0045301587910536,
+ "fs_offset": 1,
+ "c_hat": 1.9822535514831543,
+ "kappa_hat": 0.0137419318780303,
+ "wind_rmse": 0.017746448516845703,
+ "kappa_relerr": 0.37419318780302996,
+ "sindy_terms": {
+  "u_x": -1.9822535514831543,
+  "u_xx": 0.0137419318780303
+ },
+ "kappa_amp_true": 0.0,
+ "mu_true": 0.0,
+ "basis": "mlp",
+ "oracle": 0
+}

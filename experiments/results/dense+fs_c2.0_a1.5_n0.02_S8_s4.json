@@ -1,0 +1,34 @@
+{
+ "model": "dense",
+ "fs": 1,
+ "tag": "",
+ "seed": 4,
+ "noise": 0.02,
+ "c_true": 2.0,
+ "amp": 1.5,
+ "kappa_true": 0.01,
+ "n_sensors": 8,
+ "err_interp": 0.3322908683682789,
+ "err_extrap": 0.3492435474732565,
+ "err_final": 0.30747740371366344,
+ "mass_drift": 0.07664530135056459,
+ "n_params": 12993,
+ "n_nonzero": 12993,
+ "train_time_s": 564.7959184646606,
+ "c_init": 3.159802152032756,
+ "fs_offset": 1,
+ "c_hat": 2.039067506790161,
+ "kappa_hat": 0.04488296061754227,
+ "wind_rmse": 0.37490680731059756,
+ "kappa_relerr": 3.4882960617542262,
+ "wind_alpha": [
+  -0.5263294577598572
+ ],
+ "wind_beta": [
+  1.5081506967544556
+ ],
+ "kappa_amp_true": 0.0,
+ "mu_true": 0.0,
+ "basis": "mlp",
+ "oracle": 0
+}

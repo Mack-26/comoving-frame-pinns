@@ -1,0 +1,32 @@
+{
+ "model": "frame_mlp_sindy",
+ "fs": 1,
+ "tag": "_offgrid",
+ "seed": 2,
+ "noise": 0.02,
+ "c_true": 1.37,
+ "amp": 0.0,
+ "kappa_true": 0.01,
+ "n_sensors": 8,
+ "err_interp": 0.018242318485610705,
+ "err_extrap": 0.019886094467559196,
+ "err_final": 0.023542049034232126,
+ "mass_drift": 0.0031203019317268864,
+ "n_params": 2,
+ "n_nonzero": 2,
+ "train_time_s": 568.5665493011475,
+ "c_init": 1.455093698137469,
+ "fs_offset": 1,
+ "c_hat": 1.3791440725326538,
+ "kappa_hat": 0.010052468627691269,
+ "wind_rmse": 0.009144072532653702,
+ "kappa_relerr": 0.005246862769126871,
+ "sindy_terms": {
+  "u_x": -1.3791440725326538,
+  "u_xx": 0.010052468627691269
+ },
+ "kappa_amp_true": 0.0,
+ "mu_true": 0.0,
+ "basis": "mlp",
+ "oracle": 0
+}

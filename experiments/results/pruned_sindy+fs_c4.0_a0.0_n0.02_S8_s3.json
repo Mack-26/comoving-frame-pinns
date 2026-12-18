@@ -1,0 +1,33 @@
+{
+ "model": "pruned_sindy",
+ "fs": 1,
+ "tag": "",
+ "seed": 3,
+ "noise": 0.02,
+ "c_true": 4.0,
+ "amp": 0.0,
+ "kappa_true": 0.01,
+ "n_sensors": 8,
+ "err_interp": 0.5966978606275677,
+ "err_extrap": 0.4381825357406292,
+ "err_final": 0.3942320812418826,
+ "mass_drift": 0.11569193195460056,
+ "n_params": 3,
+ "n_nonzero": 3,
+ "train_time_s": 752.8015191555023,
+ "c_init": 4.005987146550314,
+ "fs_offset": 1,
+ "c_hat": 2.929278612136841,
+ "kappa_hat": 0.0,
+ "wind_rmse": 1.0707213878631592,
+ "kappa_relerr": 1.0,
+ "sindy_terms": {
+  "1": 1.4771151542663574,
+  "u": -5.859974384307861,
+  "u_x": -2.929278612136841
+ },
+ "kappa_amp_true": 0.0,
+ "mu_true": 0.0,
+ "basis": "mlp",
+ "oracle": 0
+}

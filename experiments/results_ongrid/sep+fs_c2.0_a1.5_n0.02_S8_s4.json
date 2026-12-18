@@ -1,0 +1,33 @@
+{
+ "model": "sep",
+ "fs": 1,
+ "tag": "",
+ "seed": 4,
+ "noise": 0.02,
+ "c_true": 2.0,
+ "amp": 1.5,
+ "kappa_true": 0.01,
+ "n_sensors": 8,
+ "err_interp": 0.5996219051592468,
+ "err_extrap": 0.43861617604418635,
+ "err_final": 0.3936521009839832,
+ "mass_drift": 0.11396808933915674,
+ "n_params": 1952,
+ "n_nonzero": 1952,
+ "train_time_s": 413.6832585334778,
+ "c_init": 3.1499999999999977,
+ "c_hat": 1.2163478136062622,
+ "kappa_hat": 0.22858408093452454,
+ "wind_rmse": 1.3540702577139347,
+ "kappa_relerr": 21.858408093452454,
+ "wind_alpha": [
+  -0.8287332653999329
+ ],
+ "wind_beta": [
+  0.17926932871341705
+ ],
+ "kappa_amp_true": 0.0,
+ "mu_true": 0.0,
+ "basis": "mlp",
+ "oracle": 0
+}

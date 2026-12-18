@@ -1,0 +1,338 @@
+% references_datasets.bib  -- compiled 2026-12-04 for datasets_survey.md
+% Verification tags in comments: [xref]=Crossref record checked; [page]=official page/PDF read;
+% [U]=field not verified.
+% Keys ALREADY in references.bib (not duplicated here): krishnapriyan2021failure, zhao2024pinnsformer,
+%   xu2025pinnmamba, wu2024ropinn, xu2025fp64, takamoto2022pdebench, hettige2024airphynet,
+%   tian2025airdualode, ctenet2025, letrung2026aerochem, ma2025propinn.
+% NOTE for references.bib: ProPINN is now published in TMLR 2026 (OpenReview Wy54lrFd46, J2C
+%   certification); see ma2026propinn below as a replacement for ma2025propinn.
+% NOTE: ctenet2025 pages: Crossref gives 37789--37814; NeurIPS proceedings .bib gives 33576--33601 (unresolved).
+
+%% ---------------- Tracer experiments / dispersion benchmarks ----------------
+
+@article{nodop1998etex,
+  author  = {Nodop, K. and Connolly, R. and Girardi, F.},
+  title   = {The field campaigns of the {European Tracer Experiment (ETEX)}: overview and results},
+  journal = {Atmospheric Environment},
+  volume  = {32},
+  number  = {24},
+  pages   = {4095--4108},
+  year    = {1998},
+  doi     = {10.1016/S1352-2310(98)00190-3}
+  % [xref] Crossref title: "The field campaigns of the European Tracer Experiment (ETEX)"; subtitle ": overview and results" [U]
+}
+
+@misc{etex_jrc_data,
+  author       = {{European Commission Joint Research Centre}},
+  title        = {{ETEX} database: tracer and meteorological data for releases 1 and 2 (versions etex1\_v1.1.960505, etex2\_v1.1.970411)},
+  howpublished = {\url{https://remon.jrc.ec.europa.eu/past_activities/etex/site/datasets.htm}},
+  year         = {1997},
+  note         = {Accessed 2026-12-04}
+  % [page] files and version strings verified; year = last update of release notes (17 Aug 1997)
+}
+
+@techreport{draxler2002datem,
+  author      = {Draxler, Roland R. and Heffter, Jerome L. and Rolph, Glenn D.},
+  title       = {{DATEM}: Data Archive of Tracer Experiments and Meteorology},
+  institution = {NOAA Air Resources Laboratory},
+  address     = {Silver Spring, MD},
+  year        = {2002},
+  note        = {Report dated 14 August 2001, last revision 23 July 2002. \url{https://www.arl.noaa.gov/hysplit/datem-tracer-evaluation/datem/}}
+  % [page] PDF read (via Internet Archive copy of arl.noaa.gov)
+}
+
+@article{mosca1998statistical,
+  author  = {Mosca, Sonia and Graziani, Giovanni and Klug, Werner and Bellasio, Roberto and Bianconi, Roberto},
+  title   = {A statistical methodology for the evaluation of long-range dispersion models: an application to the {ETEX} exercise},
+  journal = {Atmospheric Environment},
+  volume  = {32},
+  number  = {24},
+  pages   = {4307--4324},
+  year    = {1998},
+  doi     = {10.1016/S1352-2310(98)00179-4}
+  % [xref] (Crossref title truncated before the colon; subtitle [U])
+}
+
+@techreport{mosca1998atmes2,
+  author      = {Mosca, S. and Bianconi, R. and Bellasio, R. and Graziani, G. and Klug, W.},
+  title       = {{ATMES II} -- Evaluation of long-range dispersion models using data of the 1st {ETEX} release},
+  institution = {European Commission Joint Research Centre},
+  number      = {EUR 17756 EN},
+  address     = {Luxembourg},
+  year        = {1998}
+  % [page] as cited in the DATEM report; not independently verified [U]
+}
+
+@article{stohl1998flexpart,
+  author  = {Stohl, A. and Hittenberger, M. and Wotawa, G.},
+  title   = {Validation of the {Lagrangian} particle dispersion model {FLEXPART} against large-scale tracer experiment data},
+  journal = {Atmospheric Environment},
+  volume  = {32},
+  number  = {24},
+  pages   = {4245--4264},
+  year    = {1998},
+  doi     = {10.1016/S1352-2310(98)00184-8}
+  % [xref]
+}
+
+@techreport{ferber1986captex,
+  author      = {Ferber, G. J. and Heffter, J. L. and Draxler, R. R. and Lagomarsino, R. J. and Thomas, F. L. and Dietz, R. N.},
+  title       = {Cross-{Appalachian} Tracer Experiment ({CAPTEX} '83) Final Report},
+  institution = {NOAA Air Resources Laboratory},
+  type        = {NOAA Technical Memorandum},
+  number      = {ERL ARL-142},
+  year        = {1986}
+  % [page] as cited in the DATEM report
+}
+
+@techreport{draxler1989anatex,
+  editor      = {Draxler, R. R. and Heffter, J. L.},
+  title       = {Across North America Tracer Experiment ({ANATEX}) Volume {I}: Description, Ground-Level Sampling at Primary Sites, and Meteorology},
+  institution = {NOAA Air Resources Laboratory},
+  type        = {NOAA Technical Memorandum},
+  number      = {ERL ARL-167},
+  year        = {1989}
+  % [page] as cited in the DATEM report
+}
+
+@article{draxler2006rank,
+  author  = {Draxler, Roland R.},
+  title   = {The Use of Global and Mesoscale Meteorological Model Data to Predict the Transport and Dispersion of Tracer Plumes over {Washington, D.C.}},
+  journal = {Weather and Forecasting},
+  volume  = {21},
+  number  = {3},
+  pages   = {383--394},
+  year    = {2006},
+  doi     = {10.1175/WAF926.1}
+  % [xref]  (source of the RANK metric as cited by Stein et al. 2015)
+}
+
+@article{hegarty2013lpdm,
+  author  = {Hegarty, Jennifer and Draxler, Roland R. and Stein, Ariel F. and Brioude, Jerome and Mountain, Marikate and Eluszkiewicz, Janusz and Nehrkorn, Thomas and Ngan, Fong and Andrews, Arlyn},
+  title   = {Evaluation of {Lagrangian} Particle Dispersion Models with Measurements from Controlled Tracer Releases},
+  journal = {Journal of Applied Meteorology and Climatology},
+  volume  = {52},
+  number  = {12},
+  pages   = {2623--2637},
+  year    = {2013},
+  doi     = {10.1175/JAMC-D-13-0125.1}
+  % [xref]
+}
+
+@article{stein2015hysplit,
+  author  = {Stein, A. F. and Draxler, R. R. and Rolph, G. D. and Stunder, B. J. B. and Cohen, M. D. and Ngan, F.},
+  title   = {{NOAA's HYSPLIT} Atmospheric Transport and Dispersion Modeling System},
+  journal = {Bulletin of the American Meteorological Society},
+  volume  = {96},
+  number  = {12},
+  pages   = {2059--2077},
+  year    = {2015},
+  doi     = {10.1175/BAMS-D-14-00110.1}
+  % [xref] [page]
+}
+
+@article{ngan2017wrfarchive,
+  author  = {Ngan, Fong and Stein, Ariel F.},
+  title   = {A Long-Term {WRF} Meteorological Archive for Dispersion Simulations: Application to Controlled Tracer Experiments},
+  journal = {Journal of Applied Meteorology and Climatology},
+  volume  = {56},
+  number  = {8},
+  pages   = {2203--2220},
+  year    = {2017},
+  doi     = {10.1175/JAMC-D-16-0345.1}
+  % [xref] [page]
+}
+
+@article{selvaratnam2023name,
+  author  = {Selvaratnam, Ragini and Thomson, David J. and Webster, Helen N.},
+  title   = {Validation of the Atmospheric Dispersion Model {NAME} against Long-Range Tracer Release Experiments},
+  journal = {Journal of Applied Meteorology and Climatology},
+  volume  = {62},
+  pages   = {1165--1174},
+  year    = {2023},
+  doi     = {10.1175/JAMC-D-23-0021.1}
+  % [xref] (authors' given names [U]; issue number [U])
+}
+
+@article{bakels2024flexpart11,
+  author  = {Bakels, Lucie and Tatsii, Daria and Tipka, Anne and Thompson, Rona and D{\"u}tsch, Marina and Blaschek, Michael and Seibert, Petra and Baier, Katharina and Bucci, Silvia and Cassiani, Massimo and Eckhardt, Sabine and Groot Zwaaftink, Christine and others},
+  title   = {{FLEXPART} version 11: improved accuracy, efficiency, and flexibility},
+  journal = {Geoscientific Model Development},
+  volume  = {17},
+  number  = {21},
+  pages   = {7595--7627},
+  year    = {2024},
+  doi     = {10.5194/gmd-17-7595-2024}
+  % [xref] first 12 authors verified; full list truncated with "others"
+}
+
+@article{bellasio2012apollo2,
+  author  = {Bellasio, R. and Scarpato, A. and Bianconi, R. and Zeppa, P.},
+  title   = {{APOLLO2}, a new long range {Lagrangian} particle dispersion model and its evaluation against the first {ETEX} tracer release},
+  journal = {Atmospheric Environment},
+  volume  = {57},
+  pages   = {244--256},
+  year    = {2012},
+  doi     = {10.1016/j.atmosenv.2012.04.017}
+  % [xref] (given names [U])
+}
+
+@article{tichy2016lsapc,
+  author  = {Tich{\'y}, Ond{\v{r}}ej and {\v{S}}m{\'i}dl, V{\'a}clav and Hofman, Radek and Stohl, Andreas},
+  title   = {{LS-APC} v1.0: a tuning-free method for the linear inverse problem and its application to source-term determination},
+  journal = {Geoscientific Model Development},
+  volume  = {9},
+  number  = {11},
+  pages   = {4297--4311},
+  year    = {2016},
+  doi     = {10.5194/gmd-9-4297-2016}
+  % [xref]
+}
+
+@article{tichy2020tuning,
+  author  = {Tich{\'y}, Ond{\v{r}}ej and Ulrych, Luk{\'a}{\v{s}} and {\v{S}}m{\'i}dl, V{\'a}clav and Evangeliou, Nikolaos and Stohl, Andreas},
+  title   = {On the tuning of atmospheric inverse methods: comparisons with the {European Tracer Experiment (ETEX)} and {Chernobyl} datasets using the atmospheric transport model {FLEXPART}},
+  journal = {Geoscientific Model Development},
+  volume  = {13},
+  number  = {12},
+  pages   = {5917--5934},
+  year    = {2020},
+  doi     = {10.5194/gmd-13-5917-2020}
+  % [xref]
+}
+
+%% ---------------- Meteorology ----------------
+
+@article{hersbach2020era5,
+  author  = {Hersbach, Hans and Bell, Bill and Berrisford, Paul and Hirahara, Shoji and Hor{\'a}nyi, Andr{\'a}s and Mu{\~n}oz-Sabater, Joaqu{\'i}n and Nicolas, Julien and Peubey, Carole and Radu, Raluca and Schepers, Dinand and Simmons, Adrian and Soci, Cornel and others},
+  title   = {The {ERA5} global reanalysis},
+  journal = {Quarterly Journal of the Royal Meteorological Society},
+  volume  = {146},
+  number  = {730},
+  pages   = {1999--2049},
+  year    = {2020},
+  doi     = {10.1002/qj.3803}
+  % [xref] first 12 authors verified
+}
+
+@misc{era5_single_levels,
+  author    = {Hersbach, H. and Bell, B. and Berrisford, P. and others},
+  title     = {{ERA5} hourly data on single levels from 1940 to present},
+  publisher = {Copernicus Climate Change Service (C3S) Climate Data Store (CDS)},
+  year      = {2023},
+  doi       = {10.24381/cds.adbb2d47}
+  % [page] DOI as given by Open-Meteo docs; author list [U]
+}
+
+@article{kalnay1996ncep,
+  author  = {Kalnay, E. and Kanamitsu, M. and Kistler, R. and Collins, W. and Deaven, D. and Gandin, L. and Iredell, M. and Saha, S. and White, G. and Woollen, J. and Zhu, Y. and Leetmaa, A. and others},
+  title   = {The {NCEP/NCAR} 40-Year Reanalysis Project},
+  journal = {Bulletin of the American Meteorological Society},
+  volume  = {77},
+  number  = {3},
+  pages   = {437--471},
+  year    = {1996},
+  doi     = {10.1175/1520-0477(1996)077<0437:TNYRP>2.0.CO;2}
+  % [xref] (Crossref lists 12 authors; remaining authors per DATEM report: Reynolds, Chelliah, Ebisuzaki, Higgins, Janowiak, Mo, Ropelewski, Wang, Jenne, Joseph)
+}
+
+@misc{zippenfenig2023openmeteo,
+  author    = {Zippenfenig, Patrick},
+  title     = {Open-Meteo.com Weather {API}},
+  publisher = {Zenodo},
+  year      = {2023},
+  doi       = {10.5281/zenodo.7970649}
+  % [page] citation as given on open-meteo.com historical-weather-api docs
+}
+
+@misc{arco_era5,
+  author       = {{Google Research}},
+  title        = {{ARCO-ERA5}: Analysis-Ready, Cloud-Optimized {ERA5}},
+  howpublished = {\url{https://github.com/google-research/arco-era5}; data at gs://gcp-public-data-arco-era5},
+  year         = {2023},
+  note         = {Accessed 2026-12-04}
+  % bucket existence and contents verified [page]; author/year/title of the dataset record [U]
+}
+
+%% ---------------- Satellite plume datasets ----------------
+
+@article{beirle2021nox,
+  author  = {Beirle, Steffen and Borger, Christian and D{\"o}rner, Steffen and Eskes, Henk and Kumar, Vinod and de Laat, Adrianus and Wagner, Thomas},
+  title   = {Catalog of {NO$_x$} emissions from point sources as derived from the divergence of the {NO$_2$} flux for {TROPOMI}},
+  journal = {Earth System Science Data},
+  volume  = {13},
+  number  = {6},
+  pages   = {2995--3012},
+  year    = {2021},
+  doi     = {10.5194/essd-13-2995-2021}
+  % [xref] [page]; data: doi:10.26050/WDCC/Quant_NOx_TROPOMI
+}
+
+%% ---------------- Air-quality ML datasets/benchmarks (new keys only) ----------------
+
+@inproceedings{wang2020pm25gnn,
+  author    = {Wang, Shuo and Li, Yanran and Zhang, Jiang and Meng, Qingye and Meng, Lingwei and Gao, Fei},
+  title     = {{PM2.5-GNN}: A Domain Knowledge Enhanced Graph Neural Network For {PM2.5} Forecasting},
+  booktitle = {Proceedings of the 28th International Conference on Advances in Geographic Information Systems (SIGSPATIAL '20)},
+  pages     = {163--166},
+  year      = {2020},
+  publisher = {Association for Computing Machinery},
+  doi       = {10.1145/3397536.3422208}
+  % [xref] DOI/pages; Crossref title is only "PM2.5-GNN" -- full title from the ACM bib in the repo README
+}
+
+@misc{knowair_zenodo,
+  author    = {Wang, Shuo and others},
+  title     = {{KnowAir} (Original Version)},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.23339627},
+  note      = {CC-BY-4.0; file KnowAir.npy, 309{,}685{,}376 bytes}
+  % [page] Zenodo API; author list and year [U]
+}
+
+@misc{knowair_v2_zenodo,
+  title     = {{KnowAir-V2}: hourly {PM2.5}/{O$_3$} and {ERA5} meteorology at 355 stations in {China}, 2016--2023},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.15614907},
+  note      = {CC-BY-4.0}
+  % [page] Zenodo; title paraphrased, authors and year [U]
+}
+
+%% ---------------- PINN benchmarks (new keys only) ----------------
+
+@article{ma2026propinn,
+  title   = {{ProPINN}: Demystifying Propagation Failures in Physics-Informed Neural Networks},
+  author  = {Ma, Yuezhou and Wu, Haixu and Zhou, Hang and Weng, Huikun and Wang, Jianmin and Long, Mingsheng},
+  journal = {Transactions on Machine Learning Research},
+  issn    = {2835-8856},
+  year    = {2026},
+  url     = {https://openreview.net/forum?id=Wy54lrFd46},
+  note    = {J2C Certification},
+  eprint  = {2502.00803},
+  archivePrefix = {arXiv}
+  % [page] OpenReview/arXiv v3; no DOI
+}
+
+@inproceedings{hao2024pinnacle,
+  author    = {Hao, Zhongkai and Yao, Jiachen and Su, Chang and Su, Hang and Wang, Ziao and Lu, Fanzhi and Xia, Zeyu and Zhang, Yichi and Liu, Songming and Lu, Lu and Zhu, Jun},
+  title     = {{PINNacle}: A Comprehensive Benchmark of Physics-Informed Neural Networks for Solving {PDEs}},
+  booktitle = {Advances in Neural Information Processing Systems (Datasets and Benchmarks Track)},
+  volume    = {37},
+  pages     = {76721--76774},
+  year      = {2024},
+  publisher = {Curran Associates, Inc.},
+  doi       = {10.52202/079017-2442},
+  eprint    = {2306.08827},
+  archivePrefix = {arXiv}
+  % [xref]
+}
+
+@misc{pdebench_data,
+  author    = {Takamoto, Makoto and Praditia, Timothy and Leiteritz, Raphael and MacKinlay, Dan and Alesiani, Francesco and Pfl{\"u}ger, Dirk and Niepert, Mathias},
+  title     = {{PDEBench} Datasets},
+  publisher = {DaRUS},
+  year      = {2022},
+  doi       = {10.18419/darus-2986},
+  note      = {Dataset version 8.0 (2024-02-13)}
+  % [page] DOI and version; DaRUS citation fields [U]
+}
