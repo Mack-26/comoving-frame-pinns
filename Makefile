@@ -45,5 +45,5 @@ arxiv:
 	  && cp $$(grep -oE 'tab_[A-Za-z0-9_]+\.tex' main_preprint.tex | sort -u) arxiv/ \
 	  && cp $$(grep -oE 'figures/[A-Za-z0-9_]+\.pdf' main_preprint.tex | sort -u) arxiv/figures/ \
 	  && sed 's/^\\bibliography{references}/\\input{main.bbl}/' main_preprint.tex > arxiv/main.tex
-	cd paper/arxiv && tectonic -X compile main.tex && tar czf ../arxiv.tar.gz main.tex main.bbl numbers.tex icml2027.sty icml2027.bst tab_*.tex figures
+	cd paper/arxiv && tectonic -X compile main.tex && COPYFILE_DISABLE=1 tar czf ../arxiv.tar.gz main.tex main.bbl numbers.tex icml2027.sty icml2027.bst tab_*.tex figures
 	@echo "wrote paper/arxiv.tar.gz (test build: paper/arxiv/main.pdf)"
