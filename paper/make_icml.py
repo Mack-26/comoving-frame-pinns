@@ -52,12 +52,12 @@ preamble = r"""\documentclass{article}
 \newcommand{\res}[1]{#1}
 \newcommand{\colr}{CoLR-PINN}
 \input{numbers.tex}
-\icmltitlerunning{PINNs in a Co-Moving Frame}
+\icmltitlerunning{Frame Matters: Learned Coordinate Frames for PINNs}
 
 \begin{document}
 \twocolumn[
-  \icmltitle{Physics-Informed Neural Networks in a Co-Moving Frame:\\
-  Overcoming Spectral Bias in Advection-Dominated Transport}
+  \icmltitle{Frame Matters: Learned Coordinate Frames Overcome\\
+  Spectral Bias in Physics-Informed Neural Networks}
   \icmlsetsymbol{equal}{*}
   \begin{icmlauthorlist}
     \icmlauthor{Anonymous Authors}{anon}

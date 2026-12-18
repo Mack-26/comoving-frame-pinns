@@ -1,8 +1,8 @@
-# Physics-Informed Neural Networks in a Co-Moving Frame
+# Frame Matters: Learned Coordinate Frames for PINNs
 
 Code, results and paper source for
 
-> **Physics-Informed Neural Networks in a Co-Moving Frame: Overcoming Spectral Bias in Advection-Dominated Transport.** Manan Arora, University of Michigan. Preprint, 2026.
+> **Frame Matters: Learned Coordinate Frames Overcome Spectral Bias in Physics-Informed Neural Networks.** Manan Arora, University of Michigan. Preprint, 2026.
 
 Physics-informed neural networks (PINNs) fail to forecast advection-dominated transport from a few sensors with
 an unknown wind. The paper shows why (in a fixed frame an advected plume has fast temporal oscillations and high
@@ -67,7 +67,7 @@ Please cite the original data providers when using these data.
 
 ```bibtex
 @misc{arora2026frame,
-  title  = {Physics-Informed Neural Networks in a Co-Moving Frame: Overcoming Spectral Bias in Advection-Dominated Transport},
+  title  = {Frame Matters: Learned Coordinate Frames Overcome Spectral Bias in Physics-Informed Neural Networks},
   author = {Arora, Manan},
   year   = {2026},
   note   = {Preprint}
