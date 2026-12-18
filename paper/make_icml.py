@@ -115,3 +115,15 @@ open("main_preprint.tex", "w").write(pre + abstract + widen(body) + end_pre + ap
 print("wrote main_preprint.tex")
 open("main_icml.tex", "w").write(doc)
 print("wrote main_icml.tex")
+
+# ---------------------------------------------------------------- arXiv source: pdfLaTeX-only, tables inlined, .bbl inlined
+import sys
+if "--arxiv" in sys.argv:
+    out = sys.argv[sys.argv.index("--arxiv") + 1]
+    s = open("main_preprint.tex").read()
+    s = "\n".join(l for l in s.split("\n") if not l.startswith("\\ifXeTeX"))           # local XeTeX font line
+    s = re.sub(r"\\inputtable (tab_[A-Za-z0-9_]+\.tex)", lambda m: open(m.group(1)).read().strip(), s)
+    s = s.replace("\\bibliography{references}", "\\input{main.bbl}")
+    assert "\\inputtable tab_" not in s and "fontspec" not in s
+    open(out, "w").write(s)
+    print("wrote", out)
